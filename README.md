@@ -32,19 +32,19 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-01 by Central Bank of Seychelles — 9 rates. Updated 2026-12-02.</summary>
+<summary>Table as text: published 2026-12-02 by Central Bank of Seychelles — 9 rates. Updated 2026-12-03.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| EUR | SCR | buy | 15.6713 |
-| EUR | SCR | middle | 15.7446 |
-| EUR | SCR | sell | 16.2658 |
-| GBP | SCR | buy | 18.3643 |
-| GBP | SCR | middle | 19.4935 |
-| GBP | SCR | sell | 19.6376 |
-| USD | SCR | buy | 14.4705 |
-| USD | SCR | middle | 14.5914 |
-| USD | SCR | sell | 14.6707 |
+| EUR | SCR | buy | 15.5276 |
+| EUR | SCR | middle | 15.7065 |
+| EUR | SCR | sell | 16.1919 |
+| GBP | SCR | buy | 18.694 |
+| GBP | SCR | middle | 19.3366 |
+| GBP | SCR | sell | 19.4107 |
+| USD | SCR | buy | 14.4018 |
+| USD | SCR | middle | 14.576 |
+| USD | SCR | sell | 14.7113 |
 
 </details>
 
